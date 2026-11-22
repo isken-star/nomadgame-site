@@ -49,7 +49,8 @@
 <!-- ============ Hero ============ -->
 <section class="hero">
   <div class="bg" aria-hidden="true"></div>
-  <div class="wrap">
+  <div class="wrap hero-grid">
+    <div class="hero-copy">
     <img class="logo" src="../img/logo.png" alt="NOMAD: Silk Road Empire" width="640" height="427">
     <p class="tagline">Guía a quince familias a través de la estepa. <br>Funda un imperio para ellas en la Ruta de la Seda.</p>
     <div class="cta">
@@ -57,11 +58,42 @@
         <svg class="apple" viewBox="0 0 24 24" aria-hidden="true"><path d="M16.4 12.6c0-2.6 2.1-3.8 2.2-3.9-1.2-1.8-3.1-2-3.7-2-1.6-.2-3.1.9-3.9.9s-2-.9-3.4-.9C5.9 6.8 4.2 7.8 3.3 9.4c-1.9 3.3-.5 8.1 1.3 10.8.9 1.3 2 2.7 3.4 2.7 1.3-.1 1.9-.9 3.5-.9s2.1.9 3.5.8c1.4 0 2.4-1.3 3.2-2.6 1-1.5 1.4-2.9 1.4-3-.1 0-2.8-1.1-2.8-4.2zM13.9 4.9c.7-.9 1.2-2.1 1.1-3.3-1 0-2.3.7-3 1.6-.7.8-1.3 2-1.1 3.2 1.1.1 2.3-.6 3-1.5z"/></svg>
         <span data-store-text>Pronto en iPhone y iPad</span>
       </a>
-      <a class="btn ghost" href="#screens">Descubre el juego</a>
+      <a class="btn ghost" href="#gallery">Descubre el juego</a>
     </div>
+    <p class="free">Gratis · Sin anuncios · Una sola compra lo desbloquea todo</p>
     <p class="langs">English <span>·</span> Русский <span>·</span> Türkçe <span>·</span> Deutsch <span>·</span> Français <span>·</span> Español</p>
+    </div>
+    <div class="hero-shot">
+      <img class="wide" src="../img/hero-capital.webp" srcset="../img/hero-capital-900.webp 900w, ../img/hero-capital.webp 1600w" sizes="(max-width: 980px) 92vw, 54vw" width="1600" height="899" alt="El juego en iPad: una capital próspera con mercados, cúpulas azules, campos y un río">
+      <div class="phone mini"><video muted loop playsinline preload="none" poster="../img/gameplay-poster.webp" data-src="../img/gameplay.mp4" aria-label="El juego en acción: una ciudad bulliciosa de la Ruta de la Seda"></video></div>
+    </div>
   </div>
   <div class="scroll-cue" aria-hidden="true"></div>
+</section>
+
+<!-- ============ Gallery ============ -->
+<section class="gallery" id="gallery">
+  <div class="wrap center">
+    <div class="ornament reveal"><i></i></div>
+    <span class="eyebrow reveal">Capturas</span>
+    <h2 class="reveal">Así es el juego</h2>
+    <p class="lead reveal">Cada imagen es el propio juego, tal como se ve en iPhone y iPad.</p>
+  </div>
+  <div class="shots-wrap">
+    <button class="shots-nav prev" type="button" aria-label="Anterior">‹</button>
+    <div class="shots" tabindex="0">
+      <figure><img src="../img/shots/es/01_capital.webp" width="520" height="1130" loading="lazy" alt="Construye tu imperio en la Ruta de la Seda. De un campamento de yurtas a una ciudad de cúpulas azules"></figure>
+      <figure><img src="../img/shots/es/02_camp.webp" width="520" height="1130" loading="lazy" alt="Empieza con quince familias. Yurtas, rebaños y un pozo junto al oasis"></figure>
+      <figure><img src="../img/shots/es/03_home.webp" width="520" height="1130" loading="lazy" alt="Cada casa quiere más. Agua, pan, fe y escuela la hacen crecer"></figure>
+      <figure><img src="../img/shots/es/04_trade.webp" width="520" height="1130" loading="lazy" alt="Hazte rico con las caravanas. Vende a Samarcanda, Bujará, Merv y Jiva"></figure>
+      <figure><img src="../img/shots/es/05_crafts.webp" width="520" height="1130" loading="lazy" alt="De la lana a la seda. Fieltro, cerámica, vidrio y seda de tus talleres"></figure>
+      <figure><img src="../img/shots/es/06_gods.webp" width="520" height="1130" loading="lazy" alt="Contenta a tres dioses. Tengri, Umay y Erlik bendicen o castigan"></figure>
+      <figure><img src="../img/shots/es/07_letter.webp" width="520" height="1130" loading="lazy" alt="Sobrevive a la estepa. Plagas, saqueos, crecidas e inviernos de hambre"></figure>
+      <figure><img src="../img/shots/es/08_khan.webp" width="520" height="1130" loading="lazy" alt="El Gran Kan te vigila. Envía su tributo o enfréntate a su ejército"></figure>
+      <figure><img src="../img/shots/es/09_campaign.webp" width="520" height="1130" loading="lazy" alt="Veinte relatos, cinco tierras. Del primer campamento al trono del kan"></figure>
+    </div>
+    <button class="shots-nav next" type="button" aria-label="Siguiente">›</button>
+  </div>
 </section>
 
 <!-- ============ The loop ============ -->
@@ -196,24 +228,6 @@
       <div class="city reveal d3"><b>Bujará</b><span>fieltro, lana, vidrio</span></div>
       <div class="city reveal d4"><b>Merv</b><span>piedra, trigo, caballos</span></div>
       <div class="city reveal d5"><b>Jiva</b><span>oro, plata, seda</span></div>
-    </div>
-  </div>
-</section>
-
-<!-- ============ Council ============ -->
-<section class="center band" id="council">
-  <div class="wrap">
-    <div class="ornament reveal"><i></i></div>
-    <span class="eyebrow reveal">Tu consejo</span>
-    <h2 class="reveal">Sabios a tu lado</h2>
-    <p class="lead reveal">Tus consejeros vigilan los graneros, los dioses, el tesoro y a los bandidos del horizonte, y te dicen sin rodeos qué necesita la ciudad.</p>
-    <div class="council">
-      <div class="advisor reveal d1"><img src="../img/art/advisor_chief.webp" alt="" loading="lazy"><b>Visir Bekzat</b><span>Consejero principal</span></div>
-      <div class="advisor reveal d2"><img src="../img/art/advisor_khan.webp" alt="" loading="lazy"><b>Enviado Altynbek</b><span>Asuntos del kan</span></div>
-      <div class="advisor reveal d3"><img src="../img/art/advisor_people.webp" alt="" loading="lazy"><b>Anciana Aigerim</b><span>El pueblo</span></div>
-      <div class="advisor reveal d1"><img src="../img/art/advisor_gods.webp" alt="" loading="lazy"><b>Chamán Kökbörü</b><span>Los dioses</span></div>
-      <div class="advisor reveal d2"><img src="../img/art/advisor_safety.webp" alt="" loading="lazy"><b>Capitán Temir</b><span>Seguridad</span></div>
-      <div class="advisor reveal d3"><img src="../img/art/advisor_trade.webp" alt="" loading="lazy"><b>Yusuf</b><span>Caravanero</span></div>
     </div>
   </div>
 </section>

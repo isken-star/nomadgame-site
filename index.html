@@ -48,7 +48,8 @@
 <!-- ============ Hero ============ -->
 <section class="hero">
   <div class="bg" aria-hidden="true"></div>
-  <div class="wrap">
+  <div class="wrap hero-grid">
+    <div class="hero-copy">
     <img class="logo" src="img/logo.png" alt="NOMAD: Silk Road Empire" width="640" height="427">
     <p class="tagline">Lead fifteen families across the steppe. <br>Build them an empire on the Silk Road.</p>
     <div class="cta">
@@ -56,11 +57,42 @@
         <svg class="apple" viewBox="0 0 24 24" aria-hidden="true"><path d="M16.4 12.6c0-2.6 2.1-3.8 2.2-3.9-1.2-1.8-3.1-2-3.7-2-1.6-.2-3.1.9-3.9.9s-2-.9-3.4-.9C5.9 6.8 4.2 7.8 3.3 9.4c-1.9 3.3-.5 8.1 1.3 10.8.9 1.3 2 2.7 3.4 2.7 1.3-.1 1.9-.9 3.5-.9s2.1.9 3.5.8c1.4 0 2.4-1.3 3.2-2.6 1-1.5 1.4-2.9 1.4-3-.1 0-2.8-1.1-2.8-4.2zM13.9 4.9c.7-.9 1.2-2.1 1.1-3.3-1 0-2.3.7-3 1.6-.7.8-1.3 2-1.1 3.2 1.1.1 2.3-.6 3-1.5z"/></svg>
         <span data-store-text>Coming soon to iPhone</span>
       </a>
-      <a class="btn ghost" href="#screens">See the game</a>
+      <a class="btn ghost" href="#gallery">See the game</a>
     </div>
+    <p class="free">Free to play · No ads · One purchase unlocks everything</p>
     <p class="langs">English <span>·</span> Русский <span>·</span> Türkçe <span>·</span> Deutsch <span>·</span> Français <span>·</span> Español</p>
+    </div>
+    <div class="hero-shot">
+      <img class="wide" src="img/hero-capital.webp" srcset="img/hero-capital-900.webp 900w, img/hero-capital.webp 1600w" sizes="(max-width: 980px) 92vw, 54vw" width="1600" height="899" alt="The game on iPad: a grown capital with markets, blue domes, fields and a river">
+      <div class="phone mini"><video muted loop playsinline preload="none" poster="img/gameplay-poster.webp" data-src="img/gameplay.mp4" aria-label="Gameplay: a busy Silk Road town"></video></div>
+    </div>
   </div>
   <div class="scroll-cue" aria-hidden="true"></div>
+</section>
+
+<!-- ============ Gallery ============ -->
+<section class="gallery" id="gallery">
+  <div class="wrap center">
+    <div class="ornament reveal"><i></i></div>
+    <span class="eyebrow reveal">Screenshots</span>
+    <h2 class="reveal">See it in play</h2>
+    <p class="lead reveal">Every picture here is the game itself, as it plays on iPhone and iPad.</p>
+  </div>
+  <div class="shots-wrap">
+    <button class="shots-nav prev" type="button" aria-label="Previous">‹</button>
+    <div class="shots" tabindex="0">
+      <figure><img src="img/shots/en/01_capital.webp" width="520" height="1130" loading="lazy" alt="Build your Silk Road empire. Grow a camp of yurts into a city of blue domes"></figure>
+      <figure><img src="img/shots/en/02_camp.webp" width="520" height="1130" loading="lazy" alt="Start with fifteen families. Yurts, herds and a well beside the oasis"></figure>
+      <figure><img src="img/shots/en/03_home.webp" width="520" height="1130" loading="lazy" alt="Every home wants more. Water, bread, faith and schooling raise it up"></figure>
+      <figure><img src="img/shots/en/04_trade.webp" width="520" height="1130" loading="lazy" alt="Grow rich on the caravans. Sell to Samarkand, Bukhara, Merv and Khiva"></figure>
+      <figure><img src="img/shots/en/05_crafts.webp" width="520" height="1130" loading="lazy" alt="From wool to silk. Felt, pottery, glass and silk from your workshops"></figure>
+      <figure><img src="img/shots/en/06_gods.webp" width="520" height="1130" loading="lazy" alt="Keep three gods happy. Tengri, Umay and Erlik bless or strike"></figure>
+      <figure><img src="img/shots/en/07_letter.webp" width="520" height="1130" loading="lazy" alt="Survive the steppe. Plague, raids, floods and hungry winters"></figure>
+      <figure><img src="img/shots/en/08_khan.webp" width="520" height="1130" loading="lazy" alt="The Great Khan is watching. Send his tribute, or face his army"></figure>
+      <figure><img src="img/shots/en/09_campaign.webp" width="520" height="1130" loading="lazy" alt="Twenty tales, five lands. From a first camp to the khan&#x27;s throne"></figure>
+    </div>
+    <button class="shots-nav next" type="button" aria-label="Next">›</button>
+  </div>
 </section>
 
 <!-- ============ The loop ============ -->
@@ -195,24 +227,6 @@
       <div class="city reveal d3"><b>Bukhara</b><span>felt, wool, glass</span></div>
       <div class="city reveal d4"><b>Merv</b><span>stone, wheat, horses</span></div>
       <div class="city reveal d5"><b>Khiva</b><span>gold, silver, silk</span></div>
-    </div>
-  </div>
-</section>
-
-<!-- ============ Council ============ -->
-<section class="center band" id="council">
-  <div class="wrap">
-    <div class="ornament reveal"><i></i></div>
-    <span class="eyebrow reveal">Your council</span>
-    <h2 class="reveal">Wise heads at your side</h2>
-    <p class="lead reveal">Your advisors watch the granaries, the gods, the treasury and the bandits on the horizon, and tell you plainly what the town needs next.</p>
-    <div class="council">
-      <div class="advisor reveal d1"><img src="img/art/advisor_chief.webp" alt="" loading="lazy"><b>Vizier Bekzat</b><span>Chief advisor</span></div>
-      <div class="advisor reveal d2"><img src="img/art/advisor_khan.webp" alt="" loading="lazy"><b>Envoy Altynbek</b><span>The Great Khan</span></div>
-      <div class="advisor reveal d3"><img src="img/art/advisor_people.webp" alt="" loading="lazy"><b>Elder Aigerim</b><span>The people</span></div>
-      <div class="advisor reveal d1"><img src="img/art/advisor_gods.webp" alt="" loading="lazy"><b>Shaman Kökbörü</b><span>The gods</span></div>
-      <div class="advisor reveal d2"><img src="img/art/advisor_safety.webp" alt="" loading="lazy"><b>Captain Temir</b><span>Safety</span></div>
-      <div class="advisor reveal d3"><img src="img/art/advisor_trade.webp" alt="" loading="lazy"><b>Yusuf</b><span>Caravan master</span></div>
     </div>
   </div>
 </section>

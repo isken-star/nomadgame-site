@@ -49,7 +49,8 @@
 <!-- ============ Hero ============ -->
 <section class="hero">
   <div class="bg" aria-hidden="true"></div>
-  <div class="wrap">
+  <div class="wrap hero-grid">
+    <div class="hero-copy">
     <img class="logo" src="../img/logo.png" alt="NOMAD: Silk Road Empire" width="640" height="427">
     <p class="tagline">Bozkırda on beş aileye önderlik edin. <br>İpek Yolu'nda onlara bir imparatorluk kurun.</p>
     <div class="cta">
@@ -57,11 +58,42 @@
         <svg class="apple" viewBox="0 0 24 24" aria-hidden="true"><path d="M16.4 12.6c0-2.6 2.1-3.8 2.2-3.9-1.2-1.8-3.1-2-3.7-2-1.6-.2-3.1.9-3.9.9s-2-.9-3.4-.9C5.9 6.8 4.2 7.8 3.3 9.4c-1.9 3.3-.5 8.1 1.3 10.8.9 1.3 2 2.7 3.4 2.7 1.3-.1 1.9-.9 3.5-.9s2.1.9 3.5.8c1.4 0 2.4-1.3 3.2-2.6 1-1.5 1.4-2.9 1.4-3-.1 0-2.8-1.1-2.8-4.2zM13.9 4.9c.7-.9 1.2-2.1 1.1-3.3-1 0-2.3.7-3 1.6-.7.8-1.3 2-1.1 3.2 1.1.1 2.3-.6 3-1.5z"/></svg>
         <span data-store-text>Yakında iPhone ve iPad'de</span>
       </a>
-      <a class="btn ghost" href="#screens">Oyuna göz atın</a>
+      <a class="btn ghost" href="#gallery">Oyuna göz atın</a>
     </div>
+    <p class="free">Ücretsiz oynayın · Reklam yok · Tek satın almayla her şey açılır</p>
     <p class="langs">English <span>·</span> Русский <span>·</span> Türkçe <span>·</span> Deutsch <span>·</span> Français <span>·</span> Español</p>
+    </div>
+    <div class="hero-shot">
+      <img class="wide" src="../img/hero-capital.webp" srcset="../img/hero-capital-900.webp 900w, ../img/hero-capital.webp 1600w" sizes="(max-width: 980px) 92vw, 54vw" width="1600" height="899" alt="iPad&#x27;de oyun: pazarları, mavi kubbeleri, tarlaları ve ırmağıyla büyümüş bir başkent">
+      <div class="phone mini"><video muted loop playsinline preload="none" poster="../img/gameplay-poster.webp" data-src="../img/gameplay.mp4" aria-label="Oyundan görüntüler: İpek Yolu&#x27;nda hareketli bir kasaba"></video></div>
+    </div>
   </div>
   <div class="scroll-cue" aria-hidden="true"></div>
+</section>
+
+<!-- ============ Gallery ============ -->
+<section class="gallery" id="gallery">
+  <div class="wrap center">
+    <div class="ornament reveal"><i></i></div>
+    <span class="eyebrow reveal">Ekran görüntüleri</span>
+    <h2 class="reveal">Oyundan kareler</h2>
+    <p class="lead reveal">Buradaki her kare oyunun kendisi; iPhone ve iPad&#x27;de oynandığı gibi.</p>
+  </div>
+  <div class="shots-wrap">
+    <button class="shots-nav prev" type="button" aria-label="Önceki">‹</button>
+    <div class="shots" tabindex="0">
+      <figure><img src="../img/shots/tr/01_capital.webp" width="520" height="1130" loading="lazy" alt="İpek Yolu imparatorluğunu kurun. Bir yurt obasını mavi kubbeli bir şehre dönüştürün"></figure>
+      <figure><img src="../img/shots/tr/02_camp.webp" width="520" height="1130" loading="lazy" alt="On beş aileyle başlayın. Vaha kıyısında yurtlar, sürüler ve bir kuyu"></figure>
+      <figure><img src="../img/shots/tr/03_home.webp" width="520" height="1130" loading="lazy" alt="Her ev daha fazlasını ister. Su, ekmek, inanç ve eğitim onu yükseltir"></figure>
+      <figure><img src="../img/shots/tr/04_trade.webp" width="520" height="1130" loading="lazy" alt="Kervanlarla zenginleşin. Semerkant, Buhara, Merv ve Hive&#x27;ye satın"></figure>
+      <figure><img src="../img/shots/tr/05_crafts.webp" width="520" height="1130" loading="lazy" alt="Yünden ipeğe. Atölyelerinizden keçe, çömlek, cam ve ipek"></figure>
+      <figure><img src="../img/shots/tr/06_gods.webp" width="520" height="1130" loading="lazy" alt="Üç tanrıyı hoşnut edin. Tengri, Umay ve Erlik kutsar ya da cezalandırır"></figure>
+      <figure><img src="../img/shots/tr/07_letter.webp" width="520" height="1130" loading="lazy" alt="Bozkırda hayatta kalın. Veba, akınlar, seller ve aç kışlar"></figure>
+      <figure><img src="../img/shots/tr/08_khan.webp" width="520" height="1130" loading="lazy" alt="Büyük Han sizi izliyor. Haracını gönderin, yoksa ordusuyla yüzleşin"></figure>
+      <figure><img src="../img/shots/tr/09_campaign.webp" width="520" height="1130" loading="lazy" alt="Yirmi destan, beş diyar. İlk obadan hanın tahtına"></figure>
+    </div>
+    <button class="shots-nav next" type="button" aria-label="Sonraki">›</button>
+  </div>
 </section>
 
 <!-- ============ The loop ============ -->
@@ -196,24 +228,6 @@
       <div class="city reveal d3"><b>Buhara</b><span>keçe, yün, cam</span></div>
       <div class="city reveal d4"><b>Merv</b><span>taş, buğday, at</span></div>
       <div class="city reveal d5"><b>Hive</b><span>altın, gümüş, ipek</span></div>
-    </div>
-  </div>
-</section>
-
-<!-- ============ Council ============ -->
-<section class="center band" id="council">
-  <div class="wrap">
-    <div class="ornament reveal"><i></i></div>
-    <span class="eyebrow reveal">Divanınız</span>
-    <h2 class="reveal">Yanı başınızda bilgeler</h2>
-    <p class="lead reveal">Danışmanlarınız ambarları, tanrıları, hazineyi ve ufuktaki haydutları gözetir; kasabanın sırada neye ihtiyacı olduğunu size açıkça söyler.</p>
-    <div class="council">
-      <div class="advisor reveal d1"><img src="../img/art/advisor_chief.webp" alt="" loading="lazy"><b>Vezir Bekzat</b><span>Baş danışman</span></div>
-      <div class="advisor reveal d2"><img src="../img/art/advisor_khan.webp" alt="" loading="lazy"><b>Elçi Altınbek</b><span>Hanın işleri</span></div>
-      <div class="advisor reveal d3"><img src="../img/art/advisor_people.webp" alt="" loading="lazy"><b>Aygerim Ana</b><span>Halk</span></div>
-      <div class="advisor reveal d1"><img src="../img/art/advisor_gods.webp" alt="" loading="lazy"><b>Şaman Kökbörü</b><span>Tanrılar</span></div>
-      <div class="advisor reveal d2"><img src="../img/art/advisor_safety.webp" alt="" loading="lazy"><b>Yüzbaşı Temir</b><span>Güvenlik</span></div>
-      <div class="advisor reveal d3"><img src="../img/art/advisor_trade.webp" alt="" loading="lazy"><b>Yusuf</b><span>Kervanbaşı</span></div>
     </div>
   </div>
 </section>

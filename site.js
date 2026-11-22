@@ -12,6 +12,28 @@
     document.addEventListener('keydown', function (e) { if (e.key === 'Escape') picker.open = false; });
   }
 
+
+  // The gameplay clip in the hero plays only on wide screens, so phones don't download it.
+  var clip = document.querySelector('.hero-shot video[data-src]');
+  if (clip && window.matchMedia('(min-width: 981px)').matches) {
+    clip.src = clip.getAttribute('data-src');
+    var still = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    if (!still) { clip.autoplay = true; clip.play().catch(function () {}); }
+  }
+
+  // Screenshot gallery: the arrows scroll by one picture.
+  document.querySelectorAll('.shots-wrap').forEach(function (wrap) {
+    var row = wrap.querySelector('.shots');
+    function step(dir) {
+      var fig = row.querySelector('figure');
+      var by = fig ? fig.getBoundingClientRect().width + 22 : 260;
+      row.scrollBy({ left: dir * by, behavior: 'smooth' });
+    }
+    var prev = wrap.querySelector('.prev'), next = wrap.querySelector('.next');
+    if (prev) prev.addEventListener('click', function () { step(-1); });
+    if (next) next.addEventListener('click', function () { step(1); });
+  });
+
   var items = document.querySelectorAll('.reveal');
   if (!('IntersectionObserver' in window)) {
     items.forEach(function (el) { el.classList.add('in'); });

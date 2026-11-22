@@ -49,7 +49,8 @@
 <!-- ============ Hero ============ -->
 <section class="hero">
   <div class="bg" aria-hidden="true"></div>
-  <div class="wrap">
+  <div class="wrap hero-grid">
+    <div class="hero-copy">
     <img class="logo" src="../img/logo.png" alt="NOMAD: Silk Road Empire" width="640" height="427">
     <p class="tagline">Проведите пятнадцать семей через степь. <br>Постройте для них империю на Шёлковом пути.</p>
     <div class="cta">
@@ -57,11 +58,42 @@
         <svg class="apple" viewBox="0 0 24 24" aria-hidden="true"><path d="M16.4 12.6c0-2.6 2.1-3.8 2.2-3.9-1.2-1.8-3.1-2-3.7-2-1.6-.2-3.1.9-3.9.9s-2-.9-3.4-.9C5.9 6.8 4.2 7.8 3.3 9.4c-1.9 3.3-.5 8.1 1.3 10.8.9 1.3 2 2.7 3.4 2.7 1.3-.1 1.9-.9 3.5-.9s2.1.9 3.5.8c1.4 0 2.4-1.3 3.2-2.6 1-1.5 1.4-2.9 1.4-3-.1 0-2.8-1.1-2.8-4.2zM13.9 4.9c.7-.9 1.2-2.1 1.1-3.3-1 0-2.3.7-3 1.6-.7.8-1.3 2-1.1 3.2 1.1.1 2.3-.6 3-1.5z"/></svg>
         <span data-store-text>Скоро на iPhone и iPad</span>
       </a>
-      <a class="btn ghost" href="#screens">Взглянуть на игру</a>
+      <a class="btn ghost" href="#gallery">Взглянуть на игру</a>
     </div>
+    <p class="free">Играйте бесплатно · Без рекламы · Одна покупка открывает всё</p>
     <p class="langs">English <span>·</span> Русский <span>·</span> Türkçe <span>·</span> Deutsch <span>·</span> Français <span>·</span> Español</p>
+    </div>
+    <div class="hero-shot">
+      <img class="wide" src="../img/hero-capital.webp" srcset="../img/hero-capital-900.webp 900w, ../img/hero-capital.webp 1600w" sizes="(max-width: 980px) 92vw, 54vw" width="1600" height="899" alt="Игра на iPad: разросшаяся столица с базарами, голубыми куполами, полями и рекой">
+      <div class="phone mini"><video muted loop playsinline preload="none" poster="../img/gameplay-poster.webp" data-src="../img/gameplay.mp4" aria-label="Игровой процесс: оживлённый город на Шёлковом пути"></video></div>
+    </div>
   </div>
   <div class="scroll-cue" aria-hidden="true"></div>
+</section>
+
+<!-- ============ Gallery ============ -->
+<section class="gallery" id="gallery">
+  <div class="wrap center">
+    <div class="ornament reveal"><i></i></div>
+    <span class="eyebrow reveal">Скриншоты</span>
+    <h2 class="reveal">Игра как она есть</h2>
+    <p class="lead reveal">Каждый кадр здесь — сама игра, такая, какой она выглядит на iPhone и iPad.</p>
+  </div>
+  <div class="shots-wrap">
+    <button class="shots-nav prev" type="button" aria-label="Назад">‹</button>
+    <div class="shots" tabindex="0">
+      <figure><img src="../img/shots/ru/01_capital.webp" width="520" height="1130" loading="lazy" alt="Постройте империю на Шёлковом пути. Из стана юрт — в город голубых куполов"></figure>
+      <figure><img src="../img/shots/ru/02_camp.webp" width="520" height="1130" loading="lazy" alt="Начните с пятнадцати семей. Юрты, стада и колодец у оазиса"></figure>
+      <figure><img src="../img/shots/ru/03_home.webp" width="520" height="1130" loading="lazy" alt="Каждому дому нужно больше. Вода, хлеб, вера и учёба поднимают его"></figure>
+      <figure><img src="../img/shots/ru/04_trade.webp" width="520" height="1130" loading="lazy" alt="Богатейте на караванах. Торгуйте с Самаркандом, Бухарой, Мервом и Хивой"></figure>
+      <figure><img src="../img/shots/ru/05_crafts.webp" width="520" height="1130" loading="lazy" alt="От шерсти до шёлка. Войлок, керамика, стекло и шёлк из ваших мастерских"></figure>
+      <figure><img src="../img/shots/ru/06_gods.webp" width="520" height="1130" loading="lazy" alt="Угодите трём богам. Тенгри, Умай и Эрлик благословляют или карают"></figure>
+      <figure><img src="../img/shots/ru/07_letter.webp" width="520" height="1130" loading="lazy" alt="Выживите в степи. Мор, набеги, разливы и голодные зимы"></figure>
+      <figure><img src="../img/shots/ru/08_khan.webp" width="520" height="1130" loading="lazy" alt="Великий хан всё видит. Пошлите дань — или встречайте его войско"></figure>
+      <figure><img src="../img/shots/ru/09_campaign.webp" width="520" height="1130" loading="lazy" alt="Двадцать сказаний, пять земель. От первого стана до ханского престола"></figure>
+    </div>
+    <button class="shots-nav next" type="button" aria-label="Далее">›</button>
+  </div>
 </section>
 
 <!-- ============ The loop ============ -->
@@ -196,24 +228,6 @@
       <div class="city reveal d3"><b>Бухара</b><span>войлок, шерсть, стекло</span></div>
       <div class="city reveal d4"><b>Мерв</b><span>камень, пшеница, лошади</span></div>
       <div class="city reveal d5"><b>Хива</b><span>золото, серебро, шёлк</span></div>
-    </div>
-  </div>
-</section>
-
-<!-- ============ Council ============ -->
-<section class="center band" id="council">
-  <div class="wrap">
-    <div class="ornament reveal"><i></i></div>
-    <span class="eyebrow reveal">Ваш совет</span>
-    <h2 class="reveal">Мудрый совет всегда рядом</h2>
-    <p class="lead reveal">Советники следят за амбарами, богами, казной и разбойниками на горизонте и прямо говорят, что городу нужно дальше.</p>
-    <div class="council">
-      <div class="advisor reveal d1"><img src="../img/art/advisor_chief.webp" alt="" loading="lazy"><b>Визирь Бекзат</b><span>Главный советник</span></div>
-      <div class="advisor reveal d2"><img src="../img/art/advisor_khan.webp" alt="" loading="lazy"><b>Посланник Алтынбек</b><span>Дела хана</span></div>
-      <div class="advisor reveal d3"><img src="../img/art/advisor_people.webp" alt="" loading="lazy"><b>Старейшина Айгерим</b><span>Народ</span></div>
-      <div class="advisor reveal d1"><img src="../img/art/advisor_gods.webp" alt="" loading="lazy"><b>Баксы Кокбору</b><span>Боги</span></div>
-      <div class="advisor reveal d2"><img src="../img/art/advisor_safety.webp" alt="" loading="lazy"><b>Сотник Темир</b><span>Безопасность</span></div>
-      <div class="advisor reveal d3"><img src="../img/art/advisor_trade.webp" alt="" loading="lazy"><b>Юсуф</b><span>Караван-баши</span></div>
     </div>
   </div>
 </section>
