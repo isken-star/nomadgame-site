@@ -718,3 +718,29 @@ footer a:hover { color: var(--gold-hi); }
   .shots figure { width: 62vw; }
   .shots-nav { display: none; }
 }
+
+/* Press kit (2026-11-23) */
+.press-actions { display: flex; gap: 12px; justify-content: center; flex-wrap: wrap; margin-top: 22px; }
+.press-grid { display: grid; grid-template-columns: minmax(0, 1fr); gap: 34px; margin-bottom: 70px; }
+@media (min-width: 900px) { .press-grid { grid-template-columns: 340px minmax(0, 1fr); align-items: start; } .press-facts { position: sticky; top: 90px; } }
+.press-facts { padding: 26px 26px 20px; }
+.press-facts h2 { margin: 0 0 14px; font-size: 1.4rem; }
+.press-facts dl { margin: 0; display: grid; gap: 4px 0; }
+.press-facts dt { font-size: .72rem; letter-spacing: .22em; text-transform: uppercase; color: var(--turquoise); margin-top: 10px; }
+.press-facts dd { margin: 0; color: var(--text); overflow-wrap: anywhere; }
+.press-text h2 { font-size: 1.5rem; margin: 1.2em 0 .4em; }
+.press-text h2:first-child { margin-top: 0; }
+.press-text p { color: var(--muted); }
+.press-text .said { font-family: var(--serif); font-size: 1.25rem; font-style: italic; color: var(--gold); }
+.press-features { max-width: 760px; margin: 0 auto 70px; padding: 0 0 0 1.2em; color: var(--muted); display: grid; gap: 8px; }
+.press-video { padding: 18px; max-width: 420px; margin: 0 auto 30px; text-align: center; }
+.press-video video { width: 100%; border-radius: 14px; display: block; background: #000; }
+.press-video p, .press-note { color: var(--muted); font-size: .92rem; text-align: center; }
+.press-shots { display: grid; gap: 12px; margin: 16px 0 18px; }
+.press-shots.shots-phone { grid-template-columns: repeat(auto-fill, minmax(120px, 1fr)); }
+.press-shots.shots-tablet { grid-template-columns: repeat(auto-fill, minmax(200px, 1fr)); margin-bottom: 70px; }
+.press-shots img { width: 100%; height: auto; display: block; border-radius: 12px; border: 1px solid var(--rim); transition: transform .2s; }
+.press-shots a:hover img { transform: translateY(-3px); border-color: var(--gold); }
+.press-brand { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 18px; max-width: 760px; margin: 0 auto 70px; }
+.press-brand a { padding: 22px; text-align: center; color: var(--gold); }
+.press-brand img { width: 100%; max-width: 220px; height: 160px; object-fit: contain; display: block; margin: 0 auto 12px; }
