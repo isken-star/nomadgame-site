@@ -744,3 +744,15 @@ footer a:hover { color: var(--gold-hi); }
 .press-brand { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 18px; max-width: 760px; margin: 0 auto 70px; }
 .press-brand a { padding: 22px; text-align: center; color: var(--gold); }
 .press-brand img { width: 100%; max-width: 220px; height: 160px; object-fit: contain; display: block; margin: 0 auto 12px; }
+
+/* ---- The guide to games like Caesar 3 ---- */
+.guide { max-width: 980px; }
+.guide h2 { margin: 1.8em 0 .7em; font-size: 1.6rem; }
+.guide p, .guide li { color: var(--muted); }
+.guide li { margin: .5em 0; }
+.guide b { color: var(--text); }
+.guide-cards { display: grid; gap: 18px; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); }
+.guide-card { padding: 26px 24px 22px; }
+.guide-card h3 { margin: 0 0 4px; }
+.guide-card .price { margin: 0 0 12px; color: var(--turquoise); font-size: .88rem; }
+.guide-card a { color: var(--gold); }
