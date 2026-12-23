@@ -756,3 +756,122 @@ footer a:hover { color: var(--gold-hi); }
 .guide-card h3 { margin: 0 0 4px; }
 .guide-card .price { margin: 0 0 12px; color: var(--turquoise); font-size: .88rem; }
 .guide-card a { color: var(--gold); }
+
+/* ===== The playable first screen (2026-12-23; play.js draws the town) ===== */
+.hero.play {
+  display: flex; flex-direction: column; align-items: center; justify-content: flex-start;
+  height: 100vh; height: 100svh; min-height: 600px; max-height: 940px; padding: 0;
+  background: #4f8f2b; color: #fff;
+}
+.hero.play::before { display: none; }
+.play .sky { position: absolute; inset: 0 0 auto 0; height: 34%; background: #0a63dc url("img/play/sky_phone.webp") center bottom / 100% auto no-repeat; }
+.play canvas { position: absolute; inset: 0; width: 100%; height: 100%; cursor: pointer; touch-action: manipulation; -webkit-tap-highlight-color: transparent; }
+.play .shade { position: absolute; inset: 0; pointer-events: none;
+  background: linear-gradient(180deg, rgba(6,20,50,.34) 0, transparent 13%, transparent 50%, rgba(18,12,8,.86) 68%, var(--ink) 76%); }
+.play .logo { position: relative; pointer-events: none; width: min(196px, 50vw); margin: calc(14px + env(safe-area-inset-top)) auto 0; filter: drop-shadow(0 6px 14px rgba(0,10,30,.55)); }
+.play .stage { flex: 1; width: 100%; min-height: 0; pointer-events: none; }
+.play .hud { position: relative; display: flex; align-items: center; gap: 8px; padding: 6px; margin-bottom: 14px; border-radius: 999px;
+  background: linear-gradient(180deg, #35251a, #1c130c); border: 1px solid var(--gold); box-shadow: inset 0 0 0 3px #1c130c, inset 0 0 0 4px var(--rim), 0 10px 26px rgba(0,0,0,.5); }
+.play .count-box { display: flex; align-items: center; gap: 7px; padding-left: 10px; font-variant-numeric: tabular-nums; font-size: 1.05rem; }
+.play .count-box img { width: 26px; height: 26px; object-fit: contain; }
+.play .count { min-width: 2.7em; font-weight: 700; color: var(--gold-hi); }
+.play .build { appearance: none; border: 1px solid #a9ece6; border-radius: 999px; cursor: pointer; min-height: 42px; padding: 0 20px;
+  color: #fff; background: linear-gradient(180deg, #35aaa2, #17716b); font: 600 1rem/1.1 var(--serif); letter-spacing: .01em; touch-action: manipulation; transition: transform .12s; }
+.play .build:active { transform: scale(.95); }
+.play .build:focus-visible, .btn:focus-visible, .getbar a:focus-visible { outline: 3px solid #fff; outline-offset: 3px; }
+.play:not(.done) .build { animation: beckon 1.8s ease-in-out infinite; }
+@keyframes beckon { 0%, 100% { box-shadow: 0 0 0 0 rgba(120,235,225,.55); } 60% { box-shadow: 0 0 0 11px rgba(120,235,225,0); } }
+.play .dots { display: none; gap: 5px; padding: 0 14px 0 4px; }
+.play .dots i { width: 7px; height: 7px; transform: rotate(45deg); border: 1px solid var(--gold-lo); }
+.play .dots i.on { background: var(--gold-hi); border-color: var(--gold-hi); }
+.play .pitch { position: relative; width: 100%; padding: 0 20px calc(20px + env(safe-area-inset-bottom)); text-align: center; pointer-events: none; }
+.play .pitch a { pointer-events: auto; }
+.play h1 { font-size: clamp(1.55rem, 7vw, 1.95rem); margin: 0 auto 15px; max-width: 17em; color: #fff; text-shadow: 0 2px 16px rgba(0,0,0,.8); -webkit-hyphens: manual; hyphens: manual; }
+.play h1 em { font-style: normal; color: var(--gold-hi); }
+.play .sub { display: none; }
+.hero.play .free { margin: 13px auto 0; font-size: .82rem; letter-spacing: 0; color: #e9d9b8; max-width: 44ch; }
+.play .qr { display: none; }
+.btn.big { padding: 11px 34px 12px 28px; gap: 14px; justify-content: center; }
+.btn.big .apple { width: 30px; height: 30px; flex: none; }
+.btn.big span { display: grid; text-align: left; line-height: 1.12; }
+.btn.big b { font-size: 1.36rem; font-weight: 700; }
+.btn.big small { font: 500 .8rem/1.3 var(--sans); letter-spacing: 0; opacity: .94; }
+.play .btn.big { width: min(340px, 100%); }
+.play.done .btn.big { animation: glow 1.5s ease-in-out infinite; }
+@keyframes glow { 50% { box-shadow: 0 0 0 3px rgba(18,12,8,.6), 0 0 0 5px var(--gold-hi), 0 0 44px rgba(255,170,80,.85); } }
+@media (max-height: 640px) and (max-width: 820px) { .play .logo { width: 160px; } }
+@media (min-width: 821px) {
+  .hero.play { display: grid; grid-template-columns: minmax(400px, 43%) 1fr; grid-template-rows: 1fr auto auto 1fr auto; height: min(100svh, 940px); min-height: 640px; padding: 0 clamp(24px, 4.5vw, 84px); justify-items: center; }
+  .play .sky { background-image: url("img/play/sky_wide.webp"); }
+  .play .shade { background:
+      linear-gradient(180deg, rgba(6,20,50,.4) 0, transparent 14%, transparent 82%, var(--ink) 100%),
+      linear-gradient(90deg, rgba(18,12,8,.93) 0, rgba(18,12,8,.86) 30%, rgba(18,12,8,.45) 43%, transparent 56%); }
+  .play .logo { grid-column: 1; grid-row: 2; justify-self: start; width: min(330px, 26vw); margin: 40px 0 12px -10px; }
+  .play .pitch { grid-column: 1; grid-row: 3; padding: 0; text-align: left; }
+  .play h1 { font-size: clamp(2rem, 3.4vw, 3.2rem); margin: 0 0 16px; }
+  .play h1 em { display: block; }
+  .play .sub { display: block; font-size: 1.14rem; color: #eadfca; max-width: 36ch; margin-bottom: 26px; }
+  .play .get { display: flex; align-items: center; gap: 26px; flex-wrap: wrap; }
+  .play .btn.big { width: auto; }
+  .hero.play .free { text-align: left; margin: 22px 0 0; max-width: none; font-size: .92rem; }
+  .play .stage { grid-column: 2; grid-row: 1 / 6; height: 100%; }
+  .play .hud { grid-column: 2; grid-row: 5; margin-bottom: 44px; }
+  .play .dots { display: flex; }
+}
+@media (min-width: 1300px) and (hover: hover) {
+  .play .qr { display: flex; align-items: center; gap: 13px; font-size: .86rem; line-height: 1.35; color: #eadfca; }
+  .play .qr img { border-radius: 9px; border: 1px solid var(--gold); }
+  .play .qr span { max-width: 8.6em; }
+}
+@media (prefers-reduced-motion: reduce) { .play .build, .play.done .btn.big { animation: none !important; } }
+
+/* Over the bright sky the header keeps to one small thing: the language. */
+body:has(.play) .top:not(.scrolled) .mark { visibility: hidden; }
+body:has(.play) .top:not(.scrolled) nav > a:not(.chip) { opacity: 1; text-shadow: 0 1px 6px rgba(0,20,50,.8); }
+body:has(.play) .top:not(.scrolled) .chip, body:has(.play) .top:not(.scrolled) .lang summary { opacity: 1; color: #fff; background: rgba(10,22,46,.5); border: 1px solid rgba(255,255,255,.4); border-radius: 999px; padding: 6px 13px; }
+@media (max-width: 820px) {
+  body:has(.play) .top:not(.scrolled) { padding: 12px 12px; }
+  body:has(.play) .top:not(.scrolled) .chip { display: none; }
+}
+
+/* A yurt's woven band between the first screen and the page. */
+.felt { height: 38px; position: relative; z-index: 1; background: #a3271f url("img/felt-band.svg") center / auto 100% repeat-x; border-block: 2px solid var(--gold); box-shadow: 0 12px 30px rgba(0,0,0,.5); }
+@media (max-width: 820px) { .felt { height: 28px; } }
+
+/* The download bar that follows a reader down the page on a phone. */
+.getbar { display: none; }
+@media (max-width: 820px) {
+  .getbar { display: flex; align-items: center; gap: 12px; position: fixed; z-index: 25; left: 10px; right: 10px; bottom: calc(10px + env(safe-area-inset-bottom)); padding: 9px 10px;
+    border-radius: 18px; border: 1px solid var(--rim-strong); background: rgba(30,20,13,.95); box-shadow: 0 14px 40px rgba(0,0,0,.65); transform: translateY(150%); visibility: hidden; transition: transform .35s var(--ease), visibility 0s .35s; }
+  .getbar.up { transform: none; visibility: visible; transition: transform .35s var(--ease); }
+  .getbar img { border-radius: 11px; flex: none; }
+  .getbar div { flex: 1; min-width: 0; line-height: 1.2; }
+  .getbar b { display: block; font-family: var(--serif); letter-spacing: .14em; color: var(--gold-hi); }
+  .getbar span { font-size: .78rem; color: var(--muted); }
+  .getbar a { flex: none; max-width: 46%; text-align: center; padding: 11px 16px; border-radius: 999px; background: linear-gradient(180deg, #ea8a3c, #c4621f); color: #fff; font: 700 .98rem/1.1 var(--serif); text-decoration: none; }
+}
+.phone.film video { display: block; width: 100%; aspect-ratio: 540 / 1170; object-fit: cover; border-radius: 38px; background: var(--ink); }
+
+/* The last call ends the page where it began: under the same bright sky. */
+.finale { padding: 150px 0 170px; }
+.finale .bg { background: url("img/play/sky_wide.webp") center 78% / cover; opacity: 1; }
+.finale::after { background: linear-gradient(180deg, var(--ink) 0, rgba(18,12,8,.25) 30%, rgba(18,12,8,.15) 60%, var(--ink) 100%); }
+.finale h2 { background: none; color: #fff; -webkit-text-fill-color: #fff; text-shadow: 0 3px 20px rgba(0,20,50,.75); }
+.finale .lead { color: #fff; text-shadow: 0 1px 10px rgba(0,20,50,.9); }
+/* The first screen in longer languages and on the smallest phones. */
+.play .hud { max-width: calc(100vw - 16px); }
+@media (min-width: 821px) { html:not([lang="en"]) .play h1 { font-size: clamp(1.7rem, 2.65vw, 2.6rem); } }
+@media (max-width: 420px) {
+  .hero.play { min-height: 540px; }
+  .play .build { padding: 0 15px; font-size: .92rem; }
+  .play .count { min-width: 2.4em; }
+  html:not([lang="en"]) .play h1 { font-size: clamp(1.35rem, 6.1vw, 1.7rem); }
+}
+@media (max-width: 345px) { .play .logo { width: 138px; margin-left: 16px; } .play .btn.big b { font-size: 1.15rem; } .play .btn.big { padding: 8px 18px; } }
+.play .free span { white-space: nowrap; }
+@media (min-width: 600px) and (max-width: 820px) {
+  .hero.play { max-height: 1080px; }
+  .play .logo { width: 300px; }
+  .play h1, html:not([lang="en"]) .play h1 { font-size: 2.5rem; }
+}
+@media (max-width: 820px) { .finale .bg { background-image: url("img/play/sky_phone.webp"); } }

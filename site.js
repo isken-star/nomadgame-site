@@ -13,13 +13,43 @@
   }
 
 
-  // The gameplay clip in the hero plays only on wide screens, so phones don't download it.
-  var clip = document.querySelector('.hero-shot video[data-src]');
-  if (clip && window.matchMedia('(min-width: 981px)').matches) {
-    clip.src = clip.getAttribute('data-src');
-    var still = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-    if (!still) { clip.autoplay = true; clip.play().catch(function () {}); }
+  // The gameplay film is fetched and played only once it's in sight.
+  var film = document.querySelector('.film video[data-src]');
+  if (film && 'IntersectionObserver' in window) {
+    var near = new IntersectionObserver(function (e) {
+      if (e[0].isIntersecting) { film.poster = film.getAttribute('data-poster'); near.disconnect(); }
+    }, { rootMargin: '700px' });
+    near.observe(film);
+  } else if (film) film.poster = film.getAttribute('data-poster');
+  if (film && 'IntersectionObserver' in window && !window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+    new IntersectionObserver(function (e) {
+      if (!e[0].isIntersecting) { film.pause(); return; }
+      if (!film.src) film.src = film.getAttribute('data-src');
+      film.play().catch(function () {});
+    }, { threshold: 0.25 }).observe(film);
   }
+
+  // The download bar on phones: up once the first screen is gone, down again at the last button.
+  var bar = document.querySelector('.getbar'), first = document.querySelector('.hero.play'), final = document.querySelector('.finale');
+  if (bar && first && final && 'IntersectionObserver' in window) {
+    var hid = { first: true, final: false };
+    var show = function () {
+      var up = !hid.first && !hid.final;
+      bar.classList.toggle('up', up);
+      bar.setAttribute('aria-hidden', String(!up));
+      bar.querySelector('a').tabIndex = up ? 0 : -1;
+    };
+    new IntersectionObserver(function (e) { hid.first = e[0].isIntersecting; show(); }).observe(first);
+    new IntersectionObserver(function (e) { hid.final = e[0].isIntersecting; show(); }).observe(final);
+  }
+
+  // Count taps on the download buttons (Fathom: no cookies, only totals), to see which
+  // button and which advert bring players.
+  document.querySelectorAll('[data-get]').forEach(function (a) {
+    a.addEventListener('click', function () {
+      if (window.fathom && fathom.trackEvent) fathom.trackEvent('App Store button: ' + a.getAttribute('data-get'));
+    });
+  });
 
   // Screenshot gallery: the arrows scroll by one picture.
   document.querySelectorAll('.shots-wrap').forEach(function (wrap) {
